@@ -1,0 +1,21 @@
+{
+  "name": "nodeproject",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Landscape",
+  "keywords": [
+    "default"
+  ],
+  "repository": {
+     "type": "git",
+    "url": "default"
+  },
+  "license": "ISC",
+  "author": "Saidjon",
+  
+  "main": "server.js",
+  "scripts": {
+    "test": "comm",
+    "start": "node server.js"
+  }
+}
